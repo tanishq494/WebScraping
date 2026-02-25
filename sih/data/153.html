@@ -1,0 +1,210 @@
+<tr role="row" class="even">
+             <td class="colomn_border sorting_1">154</td>
+<!--<td></td>-->
+
+
+        <td class="colomn_border">AICTE</td>
+        <td class="colomn_border"><a style="font-size:15px ;margin-bottom: 4px !important; cursor: pointer" data-toggle="modal" data-target="#ViewProblemStatement25159">Real-Time AI/ML-Based Phishing Detection and Prevention System.</a>
+            <div id="ViewProblemStatement25159" class="modal fade" role="dialog">
+                <div class="modal-dialog">
+
+                <!-- Modal content-->
+             <div class="modal-content">
+                <div class="modal-header">                    
+                    <button type="button" class="close PSclose" data-dismiss="modal">×</button>                    
+					<div class="row">
+						<div class="col-md-6">
+							<div class="psLogoModal">
+								<img class="navbar-brand" src="/img1/SIH-Logo.png">
+							</div>
+						</div>
+						<div class="col-md-8">
+							<div class="psTitleModalTop">
+								<h6 class="modal-title"> Problem Statement Details  </h6>
+							</div>
+						</div>
+					</div>
+                </div>
+                <div class="modal-body">
+                   
+                    <table id="settings" class="table table-bordered table-hover">
+                        <thead>
+                        <tr>
+                            <th style="vertical-align: top;">Problem Statement ID</th>
+                            <td>
+                                <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> 25159</div>
+                               </td>
+                            </tr>
+                        <tr>
+                            <th style="vertical-align: top;">Problem Statement Title</th>
+                            <td>
+                                <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> Real-Time AI/ML-Based Phishing Detection and Prevention System.</div>
+                               </td>
+                            </tr>
+                            <tr>
+                            <th style="vertical-align: top;">Description</th>
+                            <td>
+                                <!-- <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> &lt;b&gt;Background:&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+Phishing attacks have evolved into highly sophisticated cyber threats exploiting human psychology, weak security configurations, and gaps in legacy detection mechanisms. Threat actors now leverage Machine learning (ML), Deep learning (DL), and natural language generation (NLG) to create context-aware phishing campaigns that bypass signature- and rule-based security systems. Attack vectors are no longer limited to email; they now span SMS, instant messaging platforms, and websites using domain spoofing, homoglyph attacks, and redirection chains. The dynamic and polymorphic nature of these attacks has rendered traditional anti-phishing mechanisms—such as static URL blacklists, regex-based filters, and signature matching—ineffective against zero-day exploits.&lt;br&gt;&lt;br&gt;
+
+&lt;b&gt;Problem Statement:&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+Current anti-phishing ecosystems lack the technical adaptability and intelligence required to detect and mitigate emerging threats in real time. The main technical limitations include:&lt;br&gt;
+• Static Detection Models: Legacy tools rely on rule-based engines and signature libraries that fail against dynamically generated URLs, short-lived domains, and polymorphic attack payloads.&lt;br&gt;
+• Insufficient NLP/ML Analysis: Many systems lack advanced contextual and semantic analysis, resulting in undetected threats embedded in AI-generated or obfuscated messages.&lt;br&gt;
+• Complex Link Obfuscation: Phishing URLs often employ techniques like multiple HTTP 3xx redirection hops, Base64/hex encoding, and URL parameter cloaking, evading traditional scanners.&lt;br&gt;
+• Latency in Detection: Many security platforms perform post-delivery scans or asynchronous sandboxing, providing alerts after the end-user has engaged with the malicious link or attachment.&lt;br&gt;
+• Poor Model Generalization: ML classifiers trained on historical datasets often exhibit model drift and fail to generalize to zero-day phishing campaigns without active retraining pipelines.&lt;br&gt;
+• Limited Endpoint and Browser Integration: Available solutions are primarily cloud- or gateway-based, lacking lightweight real-time integrations with browsers, mail clients, and endpoint security agents.&lt;br&gt;&lt;br&gt;
+The inability to provide real-time, adaptive, and explainable threat detection significantly increases the probability of credential harvesting, session hijacking, ransomware deployment, and large-scale data breaches.&lt;br&gt;&lt;br&gt;
+
+&lt;b&gt;Proposed Solution:&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+We propose the development of a real-time phishing detection and prevention framework powered by deep learning, advanced NLP, and graph-based analytics, designed to integrate seamlessly into enterprise environments and end-user platforms.&lt;br&gt;&lt;br&gt;
+
+Key components include:&lt;br&gt;
+• &lt;b&gt;Multi-Modal Data Analysis:&lt;/b&gt;&lt;br&gt;
+➢ Textual Analysis: Transformer-based NLP models (e.g., BERT, RoBERTa) for semantic and syntactic parsing of email bodies, headers, and SMS content.&lt;br&gt;
+➢ Visual/Structural Analysis: Convolutional Neural Networks (CNNs) to analyze webpage DOM structures, rendering patterns, and brand impersonation markers.&lt;br&gt;&lt;br&gt;
+
+• &lt;b&gt;Graph-Based Link and Domain Analysis:&lt;/b&gt;&lt;br&gt;
+➢ Graph neural networks (GNNs) for relationship mapping between domains, subdomains, WHOIS records, SSL fingerprints, and DNS history.&lt;br&gt;
+➢ Identification of hidden malicious infrastructure through link traversal and detection of domain clustering patterns.&lt;br&gt;&lt;br&gt;
+
+• &lt;b&gt;Adversarial Detection Layer:&lt;/b&gt;&lt;br&gt;
+➢ Models trained to detect anomalies in AI-generated phishing content, leveraging embeddings from large language models and classifiers fine-tuned for adversarial intent detection.&lt;br&gt;&lt;br&gt;
+
+• &lt;b&gt;Continuous Learning Pipeline:&lt;/b&gt;&lt;br&gt;
+➢ Online training pipelines for incremental learning from live threat feeds, user feedback, and new IOCs (Indicators of Compromise).&lt;br&gt;
+➢ Automated retraining and validation workflows to prevent model drift.&lt;br&gt;&lt;br&gt;
+
+• &lt;b&gt;Edge and Endpoint Integration:&lt;/b&gt;&lt;br&gt;
+➢ Lightweight browser extensions for Chrome, Firefox, and Edge, integrating with email clients like Outlook and Gmail.&lt;br&gt;
+➢ Real-time local inference for sub-50 ms decision latency to ensure seamless user experience.&lt;br&gt;&lt;br&gt;
+
+• &lt;b&gt;Threat Intelligence &amp; Sandbox Integration:&lt;/b&gt;&lt;br&gt;
+➢ Bidirectional integration with open-source threat intelligence feeds (MISP, AlienVault OTX) and dynamic sandbox environments for behavioural analysis of links and attachments.&lt;br&gt;&lt;br&gt;
+
+&lt;b&gt;Expected Outcomes:&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+• Detection Accuracy: Over 95% true positive rate with a false-positive rate below 2%, validated through large-scale datasets and red-team simulations.&lt;br&gt;
+• Zero-Day Readiness: Adaptive ML pipelines enabling near-instant detection of emerging phishing campaigns.&lt;br&gt;
+• Scalability: Cloud-native microservice architecture supporting enterprise-wide deployments and individual user integration.&lt;br&gt;
+• Operational Efficiency: Real-time alerts (&amp;lt;100 ms latency) without impacting system performance.&lt;br&gt;
+• Cross-Sector Usability: A unified security tool applicable to educational institutions, SMBs, large enterprises, and government agencies.</div> -->
+                                 <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> <b>Background:</b><br><br>
+Phishing attacks have evolved into highly sophisticated cyber threats exploiting human psychology, weak security configurations, and gaps in legacy detection mechanisms. Threat actors now leverage Machine learning (ML), Deep learning (DL), and natural language generation (NLG) to create context-aware phishing campaigns that bypass signature- and rule-based security systems. Attack vectors are no longer limited to email; they now span SMS, instant messaging platforms, and websites using domain spoofing, homoglyph attacks, and redirection chains. The dynamic and polymorphic nature of these attacks has rendered traditional anti-phishing mechanisms—such as static URL blacklists, regex-based filters, and signature matching—ineffective against zero-day exploits.<br><br>
+
+<b>Problem Statement:</b><br><br>
+Current anti-phishing ecosystems lack the technical adaptability and intelligence required to detect and mitigate emerging threats in real time. The main technical limitations include:<br>
+• Static Detection Models: Legacy tools rely on rule-based engines and signature libraries that fail against dynamically generated URLs, short-lived domains, and polymorphic attack payloads.<br>
+• Insufficient NLP/ML Analysis: Many systems lack advanced contextual and semantic analysis, resulting in undetected threats embedded in AI-generated or obfuscated messages.<br>
+• Complex Link Obfuscation: Phishing URLs often employ techniques like multiple HTTP 3xx redirection hops, Base64/hex encoding, and URL parameter cloaking, evading traditional scanners.<br>
+• Latency in Detection: Many security platforms perform post-delivery scans or asynchronous sandboxing, providing alerts after the end-user has engaged with the malicious link or attachment.<br>
+• Poor Model Generalization: ML classifiers trained on historical datasets often exhibit model drift and fail to generalize to zero-day phishing campaigns without active retraining pipelines.<br>
+• Limited Endpoint and Browser Integration: Available solutions are primarily cloud- or gateway-based, lacking lightweight real-time integrations with browsers, mail clients, and endpoint security agents.<br><br>
+The inability to provide real-time, adaptive, and explainable threat detection significantly increases the probability of credential harvesting, session hijacking, ransomware deployment, and large-scale data breaches.<br><br>
+
+<b>Proposed Solution:</b><br><br>
+We propose the development of a real-time phishing detection and prevention framework powered by deep learning, advanced NLP, and graph-based analytics, designed to integrate seamlessly into enterprise environments and end-user platforms.<br><br>
+
+Key components include:<br>
+• <b>Multi-Modal Data Analysis:</b><br>
+➢ Textual Analysis: Transformer-based NLP models (e.g., BERT, RoBERTa) for semantic and syntactic parsing of email bodies, headers, and SMS content.<br>
+➢ Visual/Structural Analysis: Convolutional Neural Networks (CNNs) to analyze webpage DOM structures, rendering patterns, and brand impersonation markers.<br><br>
+
+• <b>Graph-Based Link and Domain Analysis:</b><br>
+➢ Graph neural networks (GNNs) for relationship mapping between domains, subdomains, WHOIS records, SSL fingerprints, and DNS history.<br>
+➢ Identification of hidden malicious infrastructure through link traversal and detection of domain clustering patterns.<br><br>
+
+• <b>Adversarial Detection Layer:</b><br>
+➢ Models trained to detect anomalies in AI-generated phishing content, leveraging embeddings from large language models and classifiers fine-tuned for adversarial intent detection.<br><br>
+
+• <b>Continuous Learning Pipeline:</b><br>
+➢ Online training pipelines for incremental learning from live threat feeds, user feedback, and new IOCs (Indicators of Compromise).<br>
+➢ Automated retraining and validation workflows to prevent model drift.<br><br>
+
+• <b>Edge and Endpoint Integration:</b><br>
+➢ Lightweight browser extensions for Chrome, Firefox, and Edge, integrating with email clients like Outlook and Gmail.<br>
+➢ Real-time local inference for sub-50 ms decision latency to ensure seamless user experience.<br><br>
+
+• <b>Threat Intelligence &amp; Sandbox Integration:</b><br>
+➢ Bidirectional integration with open-source threat intelligence feeds (MISP, AlienVault OTX) and dynamic sandbox environments for behavioural analysis of links and attachments.<br><br>
+
+<b>Expected Outcomes:</b><br><br>
+• Detection Accuracy: Over 95% true positive rate with a false-positive rate below 2%, validated through large-scale datasets and red-team simulations.<br>
+• Zero-Day Readiness: Adaptive ML pipelines enabling near-instant detection of emerging phishing campaigns.<br>
+• Scalability: Cloud-native microservice architecture supporting enterprise-wide deployments and individual user integration.<br>
+• Operational Efficiency: Real-time alerts (&lt;100 ms latency) without impacting system performance.<br>
+• Cross-Sector Usability: A unified security tool applicable to educational institutions, SMBs, large enterprises, and government agencies.</div>
+                               </td>
+                            </tr>
+
+                            <tr>
+                                <th>Organization</th>
+                            <td>AICTE </td>
+                                            
+                            </tr>  
+                            
+                            <tr>
+                                <th>Department</th>
+                            <td>
+                                Cyber Security Cell 
+                                <!-- echo $user_info->department;  -->
+                            </td>
+                                            
+                            </tr>  
+
+                            <tr>
+                            <th>Category</th>
+                            <td>Software</td>
+                            </tr>
+
+                            <tr>
+                            <th>Theme</th>
+                            <td>Blockchain &amp; Cybersecurity</td>
+                            </tr>
+                            <tr>
+                              <th>Youtube Link</th>
+                              <td>
+                                    <a href=" " target="_blank"> </a>
+                            </td>  
+                            </tr> 
+                          <!--                             <tr>
+                              <th>Dataset Link</th>
+                              <td>
+                                
+                                    <br>
+                                     <a href=""><br></a>
+                                 <a href="https://www.sih.gov.in/dataset/"><br></a>
+                                                                                          </td>  
+                            </tr> -->
+                                                                <tr>
+                                    <th>Dataset Link</th>
+                                    <td>
+                                                                            </td>
+                                    </tr>
+
+                            <tr>
+                              <th>Contact info</th>
+                              <td>
+                                    <a href=" " target="_blank"> </a>
+                            </td>  
+                            </tr> 
+    
+                      </thead>
+                     </table> 
+                </div>
+
+                </div>
+
+                </div>
+                </div>
+            </td>
+            
+            <td>Software</td>
+            <td>SIH25159</td>
+            <td>250/500</td>
+           
+            <td>Blockchain &amp; Cybersecurity</td>
+            <td>15 October 2025</td>
+
+            <!-- <td>15-10-2025</td> -->
+        </tr>

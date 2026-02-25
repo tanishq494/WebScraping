@@ -1,0 +1,204 @@
+<tr role="row" class="odd">
+             <td class="colomn_border sorting_1">155</td>
+<!--<td></td>-->
+
+
+        <td class="colomn_border">AICTE</td>
+        <td class="colomn_border"><a style="font-size:15px ;margin-bottom: 4px !important; cursor: pointer" data-toggle="modal" data-target="#ViewProblemStatement25160">AI-Driven Next-Generation Firewall for Dynamic Threat Detection and Zero Trust Implementation</a>
+            <div id="ViewProblemStatement25160" class="modal fade" role="dialog">
+                <div class="modal-dialog">
+
+                <!-- Modal content-->
+             <div class="modal-content">
+                <div class="modal-header">                    
+                    <button type="button" class="close PSclose" data-dismiss="modal">×</button>                    
+					<div class="row">
+						<div class="col-md-6">
+							<div class="psLogoModal">
+								<img class="navbar-brand" src="/img1/SIH-Logo.png">
+							</div>
+						</div>
+						<div class="col-md-8">
+							<div class="psTitleModalTop">
+								<h6 class="modal-title"> Problem Statement Details  </h6>
+							</div>
+						</div>
+					</div>
+                </div>
+                <div class="modal-body">
+                   
+                    <table id="settings" class="table table-bordered table-hover">
+                        <thead>
+                        <tr>
+                            <th style="vertical-align: top;">Problem Statement ID</th>
+                            <td>
+                                <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> 25160</div>
+                               </td>
+                            </tr>
+                        <tr>
+                            <th style="vertical-align: top;">Problem Statement Title</th>
+                            <td>
+                                <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> AI-Driven Next-Generation Firewall for Dynamic Threat Detection and Zero Trust Implementation</div>
+                               </td>
+                            </tr>
+                            <tr>
+                            <th style="vertical-align: top;">Description</th>
+                            <td>
+                                <!-- <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> &lt;b&gt;Background:&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+The rapid proliferation of cloud-native infrastructures, remote workforce environments, and IoT/IIoT ecosystems has rendered traditional stateful firewalls obsolete. Static rule-based inspection mechanisms are inadequate to detect polymorphic malware, encrypted command-and-control (C2) channels, supply chain attacks, and zero-day exploits that leverage advanced evasion techniques. Attackers increasingly use AI-driven offensive tools, adversarial machine learning (AML), and living-off-the-land (LotL) strategies to bypass legacy defences.&lt;br&gt;&lt;br&gt;
+Furthermore, TLS/SSL encryption now accounts for over 80% of network traffic, severely limiting visibility for signature-based firewalls. The shift toward Zero Trust Network Architecture (ZTNA) — characterized by continuous verification, micro-segmentation, and least-privilege enforcement — demands a context-aware, dynamically adaptive security system capable of real-time threat intelligence and proactive remediation.&lt;br&gt;&lt;br&gt;
+
+&lt;b&gt;Problem Statement:&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+Current NGFWs lack cognitive capabilities for advanced pattern recognition, anomaly detection, and real-time automated mitigation. Limitations include:&lt;br&gt;
+• Inability to de-anonymize and analyze encrypted traffic (TLS 1.3, QUIC) without compromising performance.&lt;br&gt;
+• Static security policies that cannot dynamically adapt to new Indicators of Compromise (IoCs) or MITRE ATT&amp;amp;CK® TTPs (Tactics, Techniques, and Procedures).&lt;br&gt;
+• Minimal integration with Zero Trust principles, leaving organizations vulnerable to insider threats and credential abuse.&lt;br&gt;
+• Limited utilization of cloud-scale AI/ML for federated learning and predictive analytics, resulting in delayed or insufficient responses to emerging attack vectors.&lt;br&gt;&lt;br&gt;
+
+&lt;b&gt;Proposed Solution:&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+Design and develop an AI-powered Next-Generation Firewall (NGFW) that integrates Deep Learning (DL), Natural Language Processing (NLP), and graph-based anomaly detection for intelligent, context-aware security enforcement. The system will include:&lt;br&gt;&lt;br&gt;
+
+&lt;b&gt;Advanced Traffic Analysis:&lt;/b&gt;&lt;br&gt;
+• Deploy Deep Packet Inspection (DPI) combined with SSL/TLS inspection powered by Lightweight Convolutional Neural Networks (CNNs) to classify encrypted traffic with minimal latency.&lt;br&gt;
+• Integrate unsupervised clustering algorithms (e.g., DBSCAN, Isolation Forest) for anomaly detection in real-time data streams.&lt;br&gt;&lt;br&gt;
+
+&lt;b&gt;Zero Trust Integration:&lt;/b&gt;&lt;br&gt;
+• Enforce adaptive policy control using risk-based authentication (RBA) and behavioural biometrics for user and device verification.&lt;br&gt;
+• Implement micro-segmentation at the software-defined perimeter (SDP) level to contain lateral movement.&lt;br&gt;&lt;br&gt;
+
+&lt;b&gt;Federated AI for Threat Intelligence:&lt;/b&gt;&lt;br&gt;
+• Use federated learning frameworks (e.g., TensorFlow Federated, PySyft) to share anonymized model updates across distributed NGFW deployments while maintaining data privacy.&lt;br&gt;
+• Correlate external threat intelligence feeds (STIX/TAXII standards) with internal telemetry for predictive defence and proactive rule updates.&lt;br&gt;&lt;br&gt;
+
+&lt;b&gt;Automated Incident Response:&lt;/b&gt;&lt;br&gt;
+• Integrate Security Orchestration, Automation, and Response (SOAR) workflows to trigger automated containment, quarantine, or sandboxing of malicious entities.&lt;br&gt;
+• Utilize reinforcement learning models to optimize firewall rule sets dynamically based on evolving attack patterns.&lt;br&gt;&lt;br&gt;
+
+&lt;b&gt;Unified Visibility and Analytics:&lt;/b&gt;&lt;br&gt;
+• Provide a real-time security operations dashboard with advanced visualization of attack graphs, anomaly heatmaps, and threat correlation matrices.&lt;br&gt;
+• Support integration with SIEM/SOAR platforms like Splunk, ELK, or Azure Sentinel via APIs for centralized monitoring.&lt;br&gt;&lt;br&gt;
+
+&lt;b&gt;Expected Outcomes:&lt;/b&gt;&lt;br&gt;&lt;br&gt;
+• A production-ready prototype demonstrating:&lt;br&gt;
+➢ Sub-second detection and mitigation latency for threats, including zero-day attacks and polymorphic malware.&lt;br&gt;
+➢ Seamless enforcement of Zero Trust principles with adaptive access controls.&lt;br&gt;
+➢ Predictive threat modelling powered by continuous learning pipelines.&lt;br&gt;
+➢ High throughput performance validated through benchmarks (&amp;ge;40 Gbps inspection with &amp;lt;1ms latency) for enterprise-scale environments.&lt;br&gt;
+• Compatibility across multi-cloud, hybrid, and on-premise deployments with support for edge computing in IoT/IIoT ecosystems.&lt;br&gt;
+• Compliance with standards such as NIST SP 800-207, ISO/IEC 27001, and MITRE ATT&amp;amp;CK framework.</div> -->
+                                 <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> <b>Background:</b><br><br>
+The rapid proliferation of cloud-native infrastructures, remote workforce environments, and IoT/IIoT ecosystems has rendered traditional stateful firewalls obsolete. Static rule-based inspection mechanisms are inadequate to detect polymorphic malware, encrypted command-and-control (C2) channels, supply chain attacks, and zero-day exploits that leverage advanced evasion techniques. Attackers increasingly use AI-driven offensive tools, adversarial machine learning (AML), and living-off-the-land (LotL) strategies to bypass legacy defences.<br><br>
+Furthermore, TLS/SSL encryption now accounts for over 80% of network traffic, severely limiting visibility for signature-based firewalls. The shift toward Zero Trust Network Architecture (ZTNA) — characterized by continuous verification, micro-segmentation, and least-privilege enforcement — demands a context-aware, dynamically adaptive security system capable of real-time threat intelligence and proactive remediation.<br><br>
+
+<b>Problem Statement:</b><br><br>
+Current NGFWs lack cognitive capabilities for advanced pattern recognition, anomaly detection, and real-time automated mitigation. Limitations include:<br>
+• Inability to de-anonymize and analyze encrypted traffic (TLS 1.3, QUIC) without compromising performance.<br>
+• Static security policies that cannot dynamically adapt to new Indicators of Compromise (IoCs) or MITRE ATT&amp;CK® TTPs (Tactics, Techniques, and Procedures).<br>
+• Minimal integration with Zero Trust principles, leaving organizations vulnerable to insider threats and credential abuse.<br>
+• Limited utilization of cloud-scale AI/ML for federated learning and predictive analytics, resulting in delayed or insufficient responses to emerging attack vectors.<br><br>
+
+<b>Proposed Solution:</b><br><br>
+Design and develop an AI-powered Next-Generation Firewall (NGFW) that integrates Deep Learning (DL), Natural Language Processing (NLP), and graph-based anomaly detection for intelligent, context-aware security enforcement. The system will include:<br><br>
+
+<b>Advanced Traffic Analysis:</b><br>
+• Deploy Deep Packet Inspection (DPI) combined with SSL/TLS inspection powered by Lightweight Convolutional Neural Networks (CNNs) to classify encrypted traffic with minimal latency.<br>
+• Integrate unsupervised clustering algorithms (e.g., DBSCAN, Isolation Forest) for anomaly detection in real-time data streams.<br><br>
+
+<b>Zero Trust Integration:</b><br>
+• Enforce adaptive policy control using risk-based authentication (RBA) and behavioural biometrics for user and device verification.<br>
+• Implement micro-segmentation at the software-defined perimeter (SDP) level to contain lateral movement.<br><br>
+
+<b>Federated AI for Threat Intelligence:</b><br>
+• Use federated learning frameworks (e.g., TensorFlow Federated, PySyft) to share anonymized model updates across distributed NGFW deployments while maintaining data privacy.<br>
+• Correlate external threat intelligence feeds (STIX/TAXII standards) with internal telemetry for predictive defence and proactive rule updates.<br><br>
+
+<b>Automated Incident Response:</b><br>
+• Integrate Security Orchestration, Automation, and Response (SOAR) workflows to trigger automated containment, quarantine, or sandboxing of malicious entities.<br>
+• Utilize reinforcement learning models to optimize firewall rule sets dynamically based on evolving attack patterns.<br><br>
+
+<b>Unified Visibility and Analytics:</b><br>
+• Provide a real-time security operations dashboard with advanced visualization of attack graphs, anomaly heatmaps, and threat correlation matrices.<br>
+• Support integration with SIEM/SOAR platforms like Splunk, ELK, or Azure Sentinel via APIs for centralized monitoring.<br><br>
+
+<b>Expected Outcomes:</b><br><br>
+• A production-ready prototype demonstrating:<br>
+➢ Sub-second detection and mitigation latency for threats, including zero-day attacks and polymorphic malware.<br>
+➢ Seamless enforcement of Zero Trust principles with adaptive access controls.<br>
+➢ Predictive threat modelling powered by continuous learning pipelines.<br>
+➢ High throughput performance validated through benchmarks (≥40 Gbps inspection with &lt;1ms latency) for enterprise-scale environments.<br>
+• Compatibility across multi-cloud, hybrid, and on-premise deployments with support for edge computing in IoT/IIoT ecosystems.<br>
+• Compliance with standards such as NIST SP 800-207, ISO/IEC 27001, and MITRE ATT&amp;CK framework.</div>
+                               </td>
+                            </tr>
+
+                            <tr>
+                                <th>Organization</th>
+                            <td>AICTE </td>
+                                            
+                            </tr>  
+                            
+                            <tr>
+                                <th>Department</th>
+                            <td>
+                                Cyber Security Cell 
+                                <!-- echo $user_info->department;  -->
+                            </td>
+                                            
+                            </tr>  
+
+                            <tr>
+                            <th>Category</th>
+                            <td>Software</td>
+                            </tr>
+
+                            <tr>
+                            <th>Theme</th>
+                            <td>Blockchain &amp; Cybersecurity</td>
+                            </tr>
+                            <tr>
+                              <th>Youtube Link</th>
+                              <td>
+                                    <a href=" " target="_blank"> </a>
+                            </td>  
+                            </tr> 
+                          <!--                             <tr>
+                              <th>Dataset Link</th>
+                              <td>
+                                
+                                    <br>
+                                     <a href=""><br></a>
+                                 <a href="https://www.sih.gov.in/dataset/"><br></a>
+                                                                                          </td>  
+                            </tr> -->
+                                                                <tr>
+                                    <th>Dataset Link</th>
+                                    <td>
+                                                                            </td>
+                                    </tr>
+
+                            <tr>
+                              <th>Contact info</th>
+                              <td>
+                                    <a href=" " target="_blank"> </a>
+                            </td>  
+                            </tr> 
+    
+                      </thead>
+                     </table> 
+                </div>
+
+                </div>
+
+                </div>
+                </div>
+            </td>
+            
+            <td>Software</td>
+            <td>SIH25160</td>
+            <td>50/500</td>
+           
+            <td>Blockchain &amp; Cybersecurity</td>
+            <td>15 October 2025</td>
+
+            <!-- <td>15-10-2025</td> -->
+        </tr>

@@ -1,0 +1,124 @@
+<tr role="row" class="even">
+             <td class="colomn_border sorting_1">168</td>
+<!--<td></td>-->
+
+
+        <td class="colomn_border">Indian Space Research Organisation (ISRO)</td>
+        <td class="colomn_border"><a style="font-size:15px ;margin-bottom: 4px !important; cursor: pointer" data-toggle="modal" data-target="#ViewProblemStatement25173">Conversational SIEM Assistant for Investigation and Automated Threat Reporting using NLP</a>
+            <div id="ViewProblemStatement25173" class="modal fade" role="dialog">
+                <div class="modal-dialog">
+
+                <!-- Modal content-->
+             <div class="modal-content">
+                <div class="modal-header">                    
+                    <button type="button" class="close PSclose" data-dismiss="modal">×</button>                    
+					<div class="row">
+						<div class="col-md-6">
+							<div class="psLogoModal">
+								<img class="navbar-brand" src="/img1/SIH-Logo.png">
+							</div>
+						</div>
+						<div class="col-md-8">
+							<div class="psTitleModalTop">
+								<h6 class="modal-title"> Problem Statement Details  </h6>
+							</div>
+						</div>
+					</div>
+                </div>
+                <div class="modal-body">
+                   
+                    <table id="settings" class="table table-bordered table-hover">
+                        <thead>
+                        <tr>
+                            <th style="vertical-align: top;">Problem Statement ID</th>
+                            <td>
+                                <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> 25173</div>
+                               </td>
+                            </tr>
+                        <tr>
+                            <th style="vertical-align: top;">Problem Statement Title</th>
+                            <td>
+                                <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> Conversational SIEM Assistant for Investigation and Automated Threat Reporting using NLP</div>
+                               </td>
+                            </tr>
+                            <tr>
+                            <th style="vertical-align: top;">Description</th>
+                            <td>
+                                <!-- <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> &lt;br&gt;&lt;b&gt;Background&lt;/b&gt;&lt;br&gt;ELK-based SIEMs such as Elastic SIEM and Wazuh provide powerful log collection, correlation, and detection capabilities. However, effective interaction with these systems requires constructing complex queries using KQL or Elasticsearch DSL. A natural language interface integrated with ELK SIEMs can address this gap by enabling users to conduct investigations and generate reports conversationally, without needing to know query syntax.&lt;br&gt;&lt;br&gt;&lt;b&gt;Detailed Description&lt;/b&gt;&lt;br&gt;The task is to build an NLP-powered interface that connects directly with ELK SIEMs (Elastic SIEM/Wazuh) and supports two core functions:&lt;br&gt;&lt;ol&gt;&lt;li&gt;&lt;b&gt;Conversational Investigations:&lt;/b&gt;&lt;br&gt;• Support multi-turn natural language queries, e.g., What suspicious login attempts occurred yesterday?” followed by “Filter only VPN-related attempts.”&lt;br&gt;• Preserve context across follow-up queries.&lt;br&gt;• Translate natural language into Elasticsearch DSL or KQL, execute queries, and return structured results.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Automated Report Generation:&lt;/b&gt;&lt;br&gt;• Accept natural language requests for summaries or reports, e.g., “Generate a summary of malware detections in the past month with charts.”&lt;br&gt;• Automatically construct SIEM queries, aggregate results, and present them as narratives, tables, or charts.&lt;/li&gt;&lt;/ol&gt;&lt;br&gt;The assistant should act as a middleware layer between the user and the SIEM and have following components:&lt;br&gt;• NLP Parser: Understands natural language inputs.&lt;br&gt;• Query Generator: Maps parsed intent to Elasticsearch DSL/KQL queries using knowledge of index mappings.&lt;br&gt;• SIEM Connector: Interfaces with Elastic/Wazuh via APIs.&lt;br&gt;• Response Formatter: Converts raw results into text, tables, or visuals.&lt;br&gt;• Context Manager: Maintains dialogue history for iterative queries.&lt;br&gt;&lt;br&gt;&lt;b&gt;Key Challenges:&lt;/b&gt;&lt;br&gt;• Accurate mapping of natural-language entities (e.g., “failed logins,” “MFA attempts,” “malware activity”) to SIEM schema.&lt;br&gt;• Handling ambiguous terms (e.g., “last week,” “unusual activity”).&lt;br&gt;• Ensuring query efficiency to avoid performance bottlenecks.&lt;br&gt;• Providing clear feedback or clarification when queries cannot be resolved directly.&lt;br&gt;&lt;br&gt;&lt;b&gt;Expected Solution&lt;/b&gt;&lt;br&gt;A working NLP-driven assistant that:&lt;br&gt;&lt;ol&gt;&lt;li&gt;Translates natural language queries into optimized Elasticsearch DSL/KQL queries.&lt;/li&gt;&lt;li&gt;Supports multi-turn, context-aware investigations.&lt;/li&gt;&lt;li&gt;Generates textual, tabular, and graphical reports on-demand.&lt;/li&gt;&lt;li&gt;Integrates with Elastic/Wazuh SIEMs via APIs without modifying their core.&lt;/li&gt;&lt;li&gt;Applies intelligent query handling and error recovery to ensure reliable results.&lt;/li&gt;&lt;/ol&gt;</div> -->
+                                 <div class="style-2" style="overflow-y: auto; min-height:20px; max-height: 200px; width:100%;"> <br><b>Background</b><br>ELK-based SIEMs such as Elastic SIEM and Wazuh provide powerful log collection, correlation, and detection capabilities. However, effective interaction with these systems requires constructing complex queries using KQL or Elasticsearch DSL. A natural language interface integrated with ELK SIEMs can address this gap by enabling users to conduct investigations and generate reports conversationally, without needing to know query syntax.<br><br><b>Detailed Description</b><br>The task is to build an NLP-powered interface that connects directly with ELK SIEMs (Elastic SIEM/Wazuh) and supports two core functions:<br><ol><li><b>Conversational Investigations:</b><br>• Support multi-turn natural language queries, e.g., What suspicious login attempts occurred yesterday?” followed by “Filter only VPN-related attempts.”<br>• Preserve context across follow-up queries.<br>• Translate natural language into Elasticsearch DSL or KQL, execute queries, and return structured results.</li><li><b>Automated Report Generation:</b><br>• Accept natural language requests for summaries or reports, e.g., “Generate a summary of malware detections in the past month with charts.”<br>• Automatically construct SIEM queries, aggregate results, and present them as narratives, tables, or charts.</li></ol><br>The assistant should act as a middleware layer between the user and the SIEM and have following components:<br>• NLP Parser: Understands natural language inputs.<br>• Query Generator: Maps parsed intent to Elasticsearch DSL/KQL queries using knowledge of index mappings.<br>• SIEM Connector: Interfaces with Elastic/Wazuh via APIs.<br>• Response Formatter: Converts raw results into text, tables, or visuals.<br>• Context Manager: Maintains dialogue history for iterative queries.<br><br><b>Key Challenges:</b><br>• Accurate mapping of natural-language entities (e.g., “failed logins,” “MFA attempts,” “malware activity”) to SIEM schema.<br>• Handling ambiguous terms (e.g., “last week,” “unusual activity”).<br>• Ensuring query efficiency to avoid performance bottlenecks.<br>• Providing clear feedback or clarification when queries cannot be resolved directly.<br><br><b>Expected Solution</b><br>A working NLP-driven assistant that:<br><ol><li>Translates natural language queries into optimized Elasticsearch DSL/KQL queries.</li><li>Supports multi-turn, context-aware investigations.</li><li>Generates textual, tabular, and graphical reports on-demand.</li><li>Integrates with Elastic/Wazuh SIEMs via APIs without modifying their core.</li><li>Applies intelligent query handling and error recovery to ensure reliable results.</li></ol></div>
+                               </td>
+                            </tr>
+
+                            <tr>
+                                <th>Organization</th>
+                            <td>Indian Space Research Organisation (ISRO) </td>
+                                            
+                            </tr>  
+                            
+                            <tr>
+                                <th>Department</th>
+                            <td>
+                                Department of Space(DoS) 
+                                <!-- echo $user_info->department;  -->
+                            </td>
+                                            
+                            </tr>  
+
+                            <tr>
+                            <th>Category</th>
+                            <td>Software</td>
+                            </tr>
+
+                            <tr>
+                            <th>Theme</th>
+                            <td>Blockchain &amp; Cybersecurity</td>
+                            </tr>
+                            <tr>
+                              <th>Youtube Link</th>
+                              <td>
+                                    <a href=" " target="_blank"> </a>
+                            </td>  
+                            </tr> 
+                          <!--                             <tr>
+                              <th>Dataset Link</th>
+                              <td>
+                                
+                                    https://www.sac.gov.in/sih2025<br>
+                                     <a href="https://www.sac.gov.in/sih2025">https://www.sac.gov.in/sih2025<br></a>
+                                 <a href="https://www.sih.gov.in/dataset/https://www.sac.gov.in/sih2025">https://www.sac.gov.in/sih2025<br></a>
+                                                                                          </td>  
+                            </tr> -->
+                                                                <tr>
+                                    <th>Dataset Link</th>
+                                    <td>
+                                                                                            <a href="https://www.sac.gov.in/sih2025" target="_blank">
+                                                        https://www.sac.gov.in/sih2025                                                    </a><br>
+                                                                                    </td>
+                                    </tr>
+
+                            <tr>
+                              <th>Contact info</th>
+                              <td>
+                                    <a href=" " target="_blank"> </a>
+                            </td>  
+                            </tr> 
+    
+                      </thead>
+                     </table> 
+                </div>
+
+                </div>
+
+                </div>
+                </div>
+            </td>
+            
+            <td>Software</td>
+            <td>SIH25173</td>
+            <td>37/500</td>
+           
+            <td>Blockchain &amp; Cybersecurity</td>
+            <td>15 October 2025</td>
+
+            <!-- <td>15-10-2025</td> -->
+        </tr>
