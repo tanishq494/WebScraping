@@ -31,8 +31,8 @@ try:
     password = driver.find_element(By.ID, "password")
 
     # Replace with your LinkedIn credentials
-    email.send_keys("tanishqkr14@gmail.com")  # Replace with your email
-    password.send_keys("M.X24:2TZ?EB&a'")        # Replace with your password
+    email.send_keys("")  # Replace with your email
+    password.send_keys("")        # Replace with your password
     driver.find_element(By.CSS_SELECTOR, "button[type='submit']").click()
     time.sleep(5)  # Wait for login to complete
 
